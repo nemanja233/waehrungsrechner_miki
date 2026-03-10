@@ -1,5 +1,5 @@
 from tkinter import *
-
+#HALLLOOOOOOOOOOOOOOOO
 class Rechner(Frame):
 
     def __init__(self, window=None):
